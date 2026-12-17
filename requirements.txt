@@ -1,0 +1,5 @@
+# No scikit-learn / TensorFlow / PyTorch: the model is pure Python (see README).
+streamlit>=1.46,<2
+pandas>=2.0
+plotly>=5.18
+joblib>=1.3
